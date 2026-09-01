@@ -1,0 +1,60 @@
+{
+  "semantic_model_id": 23,
+  "semantic_model_name": "Wiring Test (project, no github)",
+  "version_id": 23,
+  "version_number": 1,
+  "status": "APPROVED",
+  "candidate": {
+    "metrics": [
+      {
+        "id": "metric:public.orders:0",
+        "name": "Order Total",
+        "expression": {
+          "op": "aggregate",
+          "filter": null,
+          "function": "SUM",
+          "expression": {
+            "op": "column",
+            "column_ref": "amount"
+          }
+        },
+        "metric_type": "SIMPLE_AGGREGATE",
+        "evidence_refs": [
+          "public.orders"
+        ]
+      }
+    ],
+    "entities": [
+      {
+        "id": "public.orders",
+        "grain": {
+          "columns": [
+            "order_id"
+          ]
+        },
+        "semantic_role": "FACT",
+        "source_table_id": "orders"
+      }
+    ],
+    "metadata": {
+      "metric_ast_version": "1.0.0",
+      "semantic_model_schema_version": "2.1.0"
+    },
+    "dimensions": [],
+    "relationships": []
+  },
+  "human_clarification": null,
+  "discovery_run_id": null,
+  "discovery_graph_id": null,
+  "catalog_snapshot_id": null,
+  "submitted_by": "test",
+  "submitted_at": "2026-08-31 23:55:56.605137+00:00",
+  "reviewed_by": "test",
+  "reviewed_at": "2026-08-31 23:55:56.617027+00:00",
+  "compiler_version": "1",
+  "dialect": "postgres",
+  "semantic_model_schema_version": "2.1.0",
+  "metric_ast_version": "1.0.0",
+  "input_hash": "83ca79a173cfb76cc0f44a8d18730376c177ba8369726a0a61b47f5464df4691",
+  "artifact_hash": "9b8101b62eb0711dd7307a44e66cfa676e67c0a6d3f3fd9f957961f691757baf"
+}
