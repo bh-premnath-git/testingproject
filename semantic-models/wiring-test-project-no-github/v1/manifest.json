@@ -1,0 +1,14 @@
+{
+  "semantic_model_id": 23,
+  "semantic_model_version_id": 23,
+  "compiler_version": "1",
+  "dialect": "postgres",
+  "artifacts": [
+    {
+      "path": "sql/fact_orders.sql",
+      "object_type": "VIEW",
+      "object_name": "semantic.fact_orders",
+      "depends_on": []
+    }
+  ]
+}
